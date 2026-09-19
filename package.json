@@ -1,0 +1,7 @@
+{
+  "name": "coilguard-website",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "CoilGuard Motor Services Website"
+}
